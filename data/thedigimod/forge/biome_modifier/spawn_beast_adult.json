@@ -1,0 +1,11 @@
+{
+  "type": "thedigimod:add_tag_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
+  ],
+  "weight": 80,
+  "minCount": 3,
+  "maxCount": 12,
+  "entity_tag": "thedigimod:spawns/beast_adult"
+}
